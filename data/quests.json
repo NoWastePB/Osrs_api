@@ -11402,7 +11402,7 @@
       "Axe (obtainable during the quest)",
       "Spyglass (obtainable from your ship's cargo hold or from Volf if you took his boat)",
       "5000 coins (if taking Volf's ship)",
-      "Talisman to access a runic altar (not needed if using the astral altar)",
+      "Talisman or Runecraft cape to access a runic altar (not needed if using the astral altar)",
       "Teleport to get off of the Graveyard after defeating the boss. There is no default way to get back to the mainland until after the quest. Alternatively, you can ride back on another player's ship."
     ],
     "rewards": [
@@ -11659,7 +11659,7 @@
     "id": "190",
     "name": "A New Leaf",
     "difficulty": "Intermediate",
-    "length": "Medium",
+    "length": "Short",
     "quest_points": "2",
     "series": "N/A",
     "release_date": "18 November 2026",
@@ -11730,7 +11730,7 @@
       {
         "skill": "Slayer",
         "level": 58,
-        "boostable": true
+        "boostable": false
       }
     ],
     "quest_requirements": [
