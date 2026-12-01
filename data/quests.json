@@ -536,7 +536,7 @@
     ],
     "rewards": [
       "4 Quest points",
-      "300 Coins",
+      "500 Coins",
       "Access to the Killerwatt Plane (Members only)",
       "An antique lamp giving 500 XP in a skill of the player's choice"
     ],
@@ -11402,8 +11402,7 @@
       "Axe (obtainable during the quest)",
       "Spyglass (obtainable from your ship's cargo hold or from Volf if you took his boat)",
       "5000 coins (if taking Volf's ship)",
-      "Talisman or Runecraft cape to access a runic altar (not needed if using the astral altar)",
-      "Teleport to get off of the Graveyard after defeating the boss. There is no default way to get back to the mainland until after the quest. Alternatively, you can ride back on another player's ship."
+      "Talisman or Runecraft cape to access a runic altar (not needed if using the astral altar)"
     ],
     "rewards": [
       "3 Quest points",
@@ -11415,8 +11414,8 @@
       "Access to the The Graveyard island, containing the Prison of Ræun, a level 65 Agility course"
     ],
     "enemies_to_defeat": [
-      "Several Skeletons that attack with Melee (all attacks can be negated by praying protect from Melee)",
-      "Several Skeleton Captain that attacks with Ranged (negated by praying Protect from Missiles)",
+      "Several skeletons that attack with Melee (all attacks can be negated by praying protect from Melee)",
+      "6 Skeleton Captains fought in 6 different fights. (Level 113 ones use range, level 128 ones use melee.)",
       "Ræun"
     ]
   },
@@ -11703,7 +11702,7 @@
       "10,000 Farming experience",
       "2,000 Cooking experience",
       "2,000 Herblore experience",
-      "An antique lamp granting 2,500 experience in any combat skill",
+      "An antique lamp granting 2,500 experience in any combat skill including prayer.",
       "Farming Guild allotment patches are permanently protected from disease.",
       "Seed packs have a 1 in 100 chance of dropping an extra seed of growth every time you take seeds from them."
     ],
