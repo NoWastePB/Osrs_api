@@ -12022,7 +12022,7 @@
     ],
     "rewards": [],
     "enemies_to_defeat": [
-      "Multiple mithril dragons (level 304)"
+      "Kill mithril dragons (level 304) until one drops a set of chewed bones (3/128 per kill)."
     ]
   },
   {
@@ -12112,7 +12112,7 @@
       "100 coins required each time you use the banker Odovacar (optional)"
     ],
     "rewards": [
-      "5,000 Slayer experience (only if not in permanent Deadman Mode) [2]",
+      "5,000 Slayer experience",
       "Tarn's diary",
       "Salve amulet (e) (20% Attack and Strength bonuses against the undead)"
     ],
