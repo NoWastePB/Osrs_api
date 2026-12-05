@@ -2517,7 +2517,7 @@
       "Water rune",
       "Earth rune",
       "Any sword or longsword that you are willing to lose (except rusty sword and prop sword)",
-      "Any arrow (except ogre arrows and training arrows)",
+      "Any arrow (except ogre arrows)",
       "Molten glass",
       "Tinderbox",
       "Hammer",
@@ -6258,7 +6258,7 @@
       "20,000 coins",
       "4 cut rubies",
       "Access to a cave where you can fight brine rats.",
-      "A piece of parchment telling you of other shipwrecks with more treasure (in the upcoming quest The Graveyard)."
+      "A piece of parchment telling you of other shipwrecks with more treasure. (Used to start The Graveyard quest.)"
     ],
     "enemies_to_defeat": [
       "Skeleton fremennik (level 40)",
@@ -11688,21 +11688,21 @@
       }
     ],
     "item_requirements": [
-      "2 Cabbages (obtainable during the quest, Draynor Manor Cabbages don't work)",
+      "2 cabbages (obtainable during the quest, Draynor Manor cabbages don't work)",
       "Compost (given during the quest)",
       "Vial of water",
       "Spade",
-      "3 Cabbage seeds (given during the quest)",
+      "3 cabbage seeds (given during the quest)",
       "Rosemary seed (given during the quest)",
-      "3 Potato seeds (given during the quest)",
-      "4 Bowls (obtainable during the quest)"
+      "3 potato seeds (given during the quest)",
+      "4 bowls (obtainable during the quest)"
     ],
     "rewards": [
       "2 Quest points",
       "10,000 Farming experience",
       "2,000 Cooking experience",
       "2,000 Herblore experience",
-      "An antique lamp granting 2,500 experience in any combat skill including prayer.",
+      "An antique lamp granting 2,500 experience in any combat skill, including Prayer.",
       "Farming Guild allotment patches are permanently protected from disease.",
       "Seed packs have a 1 in 100 chance of dropping an extra seed of growth every time you take seeds from them."
     ],
