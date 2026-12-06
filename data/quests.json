@@ -242,7 +242,7 @@
       "Lobster pot (can be bought from any fishing shop)",
       "Silk (can be bought from Thessalia for 30 coins or the Al Kharid silk stall for 3 coins -- members can steal it from the Ardougne silk stall with 20 Thieving)",
       "Magic/ranged weapon as well as a law and air rune (to cast Telekinetic Grab if your Magic level is 33 or higher) or 10,000 coins",
-      "Hammer",
+      "Hammer or Imcando hammer",
       "Anti-dragon shield (obtainable during the quest)",
       "90 steel nails (Members can buy these from the Sawmill operator north-east of Varrock, they can also be smithed at 34 Smithing using 6 steel bars by all players)",
       "3 planks (only normal planks work)",
@@ -11416,7 +11416,7 @@
     "enemies_to_defeat": [
       "Several skeletons that attack with Melee (all attacks can be negated by praying protect from Melee)",
       "6 Skeleton Captains fought in 6 different fights. (Level 113 ones use range, level 128 ones use melee.)",
-      "Ræun"
+      "Ræun (level 376)"
     ]
   },
   {
