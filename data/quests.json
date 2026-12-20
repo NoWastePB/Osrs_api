@@ -11394,8 +11394,8 @@
       }
     ],
     "item_requirements": [
-      "Parchment (or Spade to retrieve if unowned)",
-      "A Knife or fletching knife",
+      "Parchment (or a spade to retrieve if unowned)",
+      "A knife or fletching knife",
       "7 arctic pine logs",
       "21 soul runes",
       "Hammer, chisel or jeweller's chisel",
@@ -11414,8 +11414,8 @@
       "Access to the The Graveyard island, containing the Prison of Ræun, a level 65 Agility course"
     ],
     "enemies_to_defeat": [
-      "Several skeletons that attack with Melee (all attacks can be negated by praying protect from Melee)",
-      "6 skeleton captains fought in 6 different fights. (Level 113 ones use range, level 128 ones use melee.)",
+      "Several skeletons that attack with melee (all attacks can be negated by praying Protect from Melee)",
+      "6 skeleton captains fought in 6 different fights (level-113 ones attack with range; level-128 melee)",
       "Ræun (level 376)"
     ]
   },
