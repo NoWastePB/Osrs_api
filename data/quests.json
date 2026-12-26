@@ -6035,12 +6035,12 @@
       }
     ],
     "item_requirements": [
-      "A raw tuna (obtainable during quest, with 35 fishing or bought from the shop)",
+      "A raw tuna (obtainable during quest, with 35 Fishing or bought from the shop)",
       "Either 8 tin ores, 7 pieces of coal, or 6 mithril ores (depends on your Mining level; level 1 will require tin ore, 2-54 will require coal, and 55-99 require mithril ore). Note: The ores can be noted.",
       "9 ropes (obtainable during quest with 30 Crafting)",
       "A knife",
       "8 split logs (obtainable during the quest with 56 Woodcutting and an axe)",
-      "a Neitiznot shield (or 56 Woodcutting, a hammer and a bronze nail)",
+      "Neitiznot shield (or 56 Woodcutting, a hammer and a bronze nail to also complete a hard task in the Fremennik Diary)",
       "Yak-hide armour top and legs (or 46 Crafting, a needle and two thread, or a costume needle)",
       "5000 coins (optional)",
       "Silly jester costume (obtained during quest)"
@@ -8502,7 +8502,7 @@
     "item_requirements": [
       "Saw",
       "Bolt of cloth",
-      "5 mahogany planks",
+      "5 mahogany planks (7 total if planning to build the Fire of Nourishment right after the quest)",
       "Cadava berries",
       "Bucket of water (obtainable during quest)",
       "Rope (obtainable during quest)",
