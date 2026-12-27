@@ -11301,7 +11301,7 @@
       {
         "skill": "Sailing",
         "level": 65,
-        "boostable": true
+        "boostable": false
       },
       {
         "skill": "Agility",
