@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://oldschool.runescape.wiki",
-    "generated_at": "2026-12-20T09:47:16Z"
+    "generated_at": "2026-12-27T10:46:05Z"
   },
   "anagrams": [
     {
@@ -2251,6 +2251,13 @@
       "wilderness": false
     },
     {
+      "coordinate": "23 degrees 58 minutes north, 18 degrees 22 minutes east",
+      "image_url": "https://oldschool.runescape.wiki/images/Yes_check.svg?4e3f5",
+      "location": "23.58N, 18.22E",
+      "closest_teleport": "None.",
+      "wilderness": false
+    },
+    {
       "coordinate": "24 degrees 00 minutes north,29 degrees 22 minutes east",
       "image_url": "https://oldschool.runescape.wiki/images/Yes_check.svg?4e3f5",
       "location": "24.00N,29.22E",
@@ -2268,13 +2275,6 @@
       "coordinate": "24 degrees 22 minutes north, 27 degrees 00 minutes east",
       "image_url": "https://oldschool.runescape.wiki/images/Yes_check.svg?4e3f5",
       "location": "24.22N, 27.00E",
-      "closest_teleport": "None.",
-      "wilderness": false
-    },
-    {
-      "coordinate": "23 degrees 58 minutes north, 18 degrees 22 minutes east",
-      "image_url": "https://oldschool.runescape.wiki/images/Yes_check.svg?4e3f5",
-      "location": "23.58N, 18.22E",
       "closest_teleport": "None.",
       "wilderness": false
     },
@@ -3964,6 +3964,12 @@
     },
     {
       "difficulty": "master",
+      "clue": "Elvish onions.",
+      "solution": "Dig in the onion patch east of the allotment patches in the east part of Prifddinas. Requires completion of Song of the Elves.",
+      "extra": ""
+    },
+    {
+      "difficulty": "master",
       "clue": "Faint sounds of 'Arr', fire giants found deep, the eastern tip of a lake, are the rewards you could reap.",
       "solution": "Dig south of the pillar at the end of the Deep Wilderness Dungeon.",
       "extra": ""
@@ -3976,20 +3982,8 @@
     },
     {
       "difficulty": "master",
-      "clue": "Elvish onions.",
-      "solution": "Dig in the onion patch east of the allotment patches in the east part of Prifddinas. Requires completion of Song of the Elves.",
-      "extra": ""
-    },
-    {
-      "difficulty": "master",
       "clue": "Fiendish cooks probably won't dig the dirty dishes.",
       "solution": "Dig by the fire in the Rogues' Den.",
-      "extra": ""
-    },
-    {
-      "difficulty": "master",
-      "clue": "The doorman of the Warriors' Guild wishes to be impressed by how strong your equipment is.",
-      "solution": "Speak to Ghommal (or Laidee Gnonock after While Guthix Sleeps) with a total Melee Strength bonus of 100 or more. (Note: Amulet of strength gives +10, even better than a fury for this clue. A dragon battleaxe gives +85 and is relatively easy to obtain for earlier-game players. A Godsword or Barrelchest anchor on its own is over 100 Strength bonus.)",
       "extra": ""
     },
     {
@@ -4018,14 +4012,14 @@
     },
     {
       "difficulty": "master",
-      "clue": "If you're feeling brave, dig beneath the dragon's eye.",
-      "solution": "Dig below the mossy rock under the Viyeldi caves. Requires progress or completion of Legends' Quest. If the quest has not been completed, a bravery potion and rope is required. If the player has 91 Agility[boostable], they can purchase a long rope from the Darkmeyer General Store and attach it to rocks and use it to avoid having to navigate the perilous slope. If the player does not have 96 Agility[boostable], a pickaxe, a lockpick, unpowered orb, 3 cosmic runes and 30 elemental runes of one type are additionally required to enter the Viyeldi caves.",
+      "clue": "I lie beneath the first descent to the holy encampment.",
+      "solution": "Dig immediately after climbing down the first set of rocks towards Saradomin's Encampment within the God Wars Dungeon. Two ropes are needed; one to enter the dungeon and another to enter Saradomin's Encampment (not required if you've used once before already). 70 Agility is also required (cannot be boosted).",
       "extra": ""
     },
     {
       "difficulty": "master",
-      "clue": "I lie beneath the first descent to the holy encampment.",
-      "solution": "Dig immediately after climbing down the first set of rocks towards Saradomin's Encampment within the God Wars Dungeon. Two ropes are needed; one to enter the dungeon and another to enter Saradomin's Encampment (not required if you've used once before already). 70 Agility is also required (cannot be boosted).",
+      "clue": "If you're feeling brave, dig beneath the dragon's eye.",
+      "solution": "Dig below the mossy rock under the Viyeldi caves. Requires progress or completion of Legends' Quest. If the quest has not been completed, a bravery potion and rope is required. If the player has 91 Agility[boostable], they can purchase a long rope from the Darkmeyer General Store and attach it to rocks and use it to avoid having to navigate the perilous slope. If the player does not have 96 Agility[boostable], a pickaxe, a lockpick, unpowered orb, 3 cosmic runes and 30 elemental runes of one type are additionally required to enter the Viyeldi caves.",
       "extra": ""
     },
     {
@@ -4074,6 +4068,12 @@
       "difficulty": "master",
       "clue": "South of a river in a town surrounded by the undead, what lies beneath the furnace?",
       "solution": "Dig in front of the Shilo Village furnace.",
+      "extra": ""
+    },
+    {
+      "difficulty": "master",
+      "clue": "The doorman of the Warriors' Guild wishes to be impressed by how strong your equipment is.",
+      "solution": "Speak to Ghommal (or Laidee Gnonock after While Guthix Sleeps) with a total Melee Strength bonus of 100 or more. (Note: Amulet of strength gives +10, even better than a fury for this clue. A dragon battleaxe gives +85 and is relatively easy to obtain for earlier-game players. A Godsword or Barrelchest anchor on its own is over 100 Strength bonus.)",
       "extra": ""
     },
     {
@@ -5013,7 +5013,7 @@
         "Climbing boots",
         "Mitre"
       ],
-      "notes": "Requires partial completion of Desert Treasure I. Bring a ring of visibility or a ring of shadows. The ornamental rune crossbow also works. Climbing boots (g) do not work. The Egg priest mitre does not work.",
+      "notes": "Requires partial completion of Desert Treasure I. Bring a ring of visibility or a ring of shadows. The ornamental rune crossbow and climbing boots (g) also work. The Egg priest mitre does not work.",
       "map_image_url": "https://oldschool.runescape.wiki/images/thumb/Emote_clue_-_cheer_shadow_dungeon.png/150px-Emote_clue_-_cheer_shadow_dungeon.png?94e1a"
     },
     {
