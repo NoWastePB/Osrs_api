@@ -1138,8 +1138,8 @@
     ],
     "rewards": [
       "1 Quest point",
-      "500 coins",
-      "1,000 Firemaking experience"
+      "1,000 Firemaking experience",
+      "500 coins"
     ],
     "enemies_to_defeat": []
   },
@@ -7907,7 +7907,8 @@
       "A knife",
       "A fishbowl (empty)",
       "A needle (Costume needle does not work)",
-      "3 bronze wire"
+      "3 bronze wire",
+      "At least 5 free inventory spaces when diving"
     ],
     "rewards": [
       "1 Quest point",
